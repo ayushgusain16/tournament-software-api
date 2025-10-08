@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.uv/
+.python-version
+*.pyc
+dist/
+build/
+.DS_Store
+
+
